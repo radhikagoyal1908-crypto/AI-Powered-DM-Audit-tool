@@ -1,0 +1,6 @@
+{
+  "name": "MarketLens AI",
+  "description": "AI-powered digital marketing audit tool for SEO, keyword research, content quality, technical SEO, and AI search optimization (AEO & GEO).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
